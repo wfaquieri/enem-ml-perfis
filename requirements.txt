@@ -1,0 +1,29 @@
+# =====================================================================
+#  Dependencias do projeto ENEM
+#  TIC00195 - Aprendizado de Maquina 2026.1 (UFF / Instituto de Computacao)
+#  Python 3.13.4 ou superior.
+#
+#  Instalacao:
+#      python -m pip install -r requirements.txt
+# =====================================================================
+
+# --- Analise de dados ---
+pandas==2.2.3
+numpy==2.2.2
+openpyxl==3.1.5
+
+# --- Aprendizado de maquina ---
+scikit-learn==1.8.0
+
+# --- Visualizacao ---
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# --- Serializacao de modelos ---
+joblib==1.5.3
+
+# --- Jupyter ---
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+nbformat==5.10.4

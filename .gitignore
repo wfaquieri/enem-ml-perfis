@@ -1,0 +1,84 @@
+# =====================================================================
+# .gitignore — Projeto ENEM 2023 / ML
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Dados pesados (não versionar microdados nem derivados)
+# ---------------------------------------------------------------------
+dados/raw/
+dados/interim/
+dados/processed/*.parquet
+dados/processed/*.csv
+dados/processed/*.npy
+dados/processed/models/
+dados/processed/relatorio_*.txt
+
+# ---------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ---------------------------------------------------------------------
+# IDEs e editores
+# ---------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# ---------------------------------------------------------------------
+# Sistema operacional
+# ---------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------
+# Logs e dumps temporários
+# ---------------------------------------------------------------------
+*.log
+*.tmp
+*.bak
+*.backup
+
+# ---------------------------------------------------------------------
+# Arquivos de credenciais (proteção preventiva)
+# ---------------------------------------------------------------------
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+secrets.yaml
